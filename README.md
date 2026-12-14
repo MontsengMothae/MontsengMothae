@@ -38,6 +38,12 @@ The project explores open-source digital infrastructure and responsible AI to im
 
 **Vision:** To restore patient dignity, strengthen institutional accountability and advance African technological sovereignty through inclusive digital innovation.
 
+### Explore the Project
+
+[🏥 View the Rose Health Connect Repository](https://github.com/MontsengMothae/Rose-Health-Connect)
+
+Explore the proposed patient journey, integrated hospital and clinic infrastructure, responsible AI framework, healthcare governance and phased implementation roadmap.
+
 ## 💼 Professional Background
 
 - Public Policy and Governance
