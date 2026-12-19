@@ -34,11 +34,15 @@ The project explores open-source digital infrastructure and responsible AI to im
 - Patient communication and accessibility
 - Ethical data governance
 
-**Current stage:** Concept and early-stage development.
+**Current stage:** Interactive maternity prototype and pilot proposal.
 
 **Vision:** To restore patient dignity, strengthen institutional accountability and advance African technological sovereignty through inclusive digital innovation.
 
 ### Explore the Project
+
+[Download the interactive maternity demo (HTML)](https://github.com/MontsengMothae/Rose-Health-Connect/raw/refs/heads/main/docs/index.html)
+
+Open the file in a browser to follow a fictional patient from a 04:00 arrival through registration, ward placement, discharge and clinic follow-up.
 
 [🏥 View the Rose Health Connect Repository](https://github.com/MontsengMothae/Rose-Health-Connect)
 
