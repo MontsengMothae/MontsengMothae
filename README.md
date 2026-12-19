@@ -40,9 +40,9 @@ The project explores open-source digital infrastructure and responsible AI to im
 
 ### Explore the Project
 
-[Download the interactive maternity demo (HTML)](https://github.com/MontsengMothae/Rose-Health-Connect/raw/refs/heads/main/docs/index.html)
+**[Open the live demo](https://montsengmothae.github.io/Rose-Health-Connect/)** · [Download for offline use](https://github.com/MontsengMothae/Rose-Health-Connect/raw/refs/heads/main/docs/index.html)
 
-Open the file in a browser to follow a fictional patient from a 04:00 arrival through registration, ward placement, discharge and clinic follow-up.
+Follow a fictional patient from a 04:00 arrival through registration, ward placement, discharge and clinic follow-up.
 
 [🏥 View the Rose Health Connect Repository](https://github.com/MontsengMothae/Rose-Health-Connect)
 
